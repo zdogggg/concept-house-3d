@@ -651,13 +651,21 @@ rail([[630,376],[630,430],[630,483]],z);
 cylP(485,393,.52,13.35,14.55,C.steel,0,28);cylP(485,393,.2,14.55,14.62,C.steel,0,18);for(const [a,b] of [[466,374],[504,374],[466,412],[504,412]])box(a-1.5,b-1.5,a+1.5,b+1.5,13.24,13.36,C.dark);
 {const xs=[545,615],p=(x,y,z)=>[X(x),Y(y),z];for(let k=0;k<12;k++){const x=xs[0]+3+k*6;bar(p(x,430,13.42),p(x,352,14.1),.026,'#1d2c44')}bar(p(543,350,14.17),p(619,350,14.17),.17,C.steel);for(const x of xs){bar(p(x,430,13.24),p(x,352,13.95),.015,C.grey);bar(p(x,346,13.24),p(x,346,14.05),.015,C.grey)}}
 // san phoi
-for(const [x,y] of [[446,98],[602,98],[759,98]])bar([X(x),Y(y),z+1.1],[X(x),Y(y),12.49],.03,C.grey);for(const x of [448,525,602,680,757])bar([X(x),Y(93),12.46],[X(x),Y(246),12.80],.025,C.grey);
-{const x0=X(432),x1=X(772),y0=Y(252),y1=Y(84),za=12.90,zb=12.54,n=30,dx=(x1-x0)/n;sheet([[x0,y1,zb],[x1,y1,zb],[x1,y0,za],[x0,y0,za]],.012,'#5d7482',0);for(let i=0;i<=n;i++){const x=x0+i*dx;bar([x,y1,zb+.012],[x,y0,za+.012],.016,'#6d8593')}bar([x0,y1-.02,zb-.03],[x1,y1-.02,zb-.03],.045,C.steel)}
+const mangN=(x0,x1,y0,y1,zt,h,c)=>{box(x0,y0,x1,y1,zt-h,zt-h+.012,c,M.met);box(x0,y0,x1,y0+.7,zt-h,zt,c,M.met);box(x0,y1-.7,x1,y1,zt-h,zt,c,M.met);box(x0,y0,x0+.7,y1,zt-h,zt,c,M.met);box(x1-.7,y0,x1,y1,zt-h,zt,c,M.met);for(let i=0;i<=6;i++){const x=x0+4+(x1-x0-8)*i/6;box(x-.5,y0,x+.5,y1,zt-.012,zt,c,M.met)}},
+ongN=(q,c)=>{for(let i=0;i+1<q.length;i++)bar([X(q[i][0]),Y(q[i][1]),q[i][2]],[X(q[i+1][0]),Y(q[i+1][1]),q[i+1][2]],.045,c)};
+for(const [x,y] of [[446,98],[602,98],[759,98]])bar([X(x),Y(y),z+1.1],[X(x),Y(y),12.43],.03,C.grey);for(const x of [448,525,602,680,757])bar([X(x),Y(103),12.51],[X(x),Y(246),12.80],.025,C.grey);
+{const x0=X(432),x1=X(772),y0=Y(252),y1=Y(101),za=12.90,zb=12.58,n=30,dx=(x1-x0)/n;sheet([[x0,y1,zb],[x1,y1,zb],[x1,y0,za],[x0,y0,za]],.012,'#8b9196',M.met);for(let i=0;i<=n;i++){const x=x0+i*dx;bar([x,y1,zb+.012],[x,y0,za+.012],.016,'#7b8083',M.met)}}mangN(430,773,93.6,104,12.555,.12,'#4b4f53');ongN([[457,99,12.44],[457,109,12.36],[457,109,z+.06]],'#e3e6e7');for(const h of [.6,1.4,2.0])box(452,106,461,112,z+h,z+h+.025,'#6d7376',M.met);
 // khung mai san truoc
-{const zf=12.30,zb=12.84,yb=Y(553),yf=Y(800),xs=[404,528,652,772];for(const x of xs){bar([X(x),yf,zf],[X(x),yb,zb],.035,C.frame)}bar([X(400),yf,zf-.03],[X(776),yf,zf-.03],.045,C.frame);bar([X(404),yb-.03,zb],[X(772),yb-.03,zb],.04,C.frame);for(const x of [400,776])bar([X(x),Y(726),z+1.1],[X(x),Y(726),12.42],.045,C.frame);bar([X(400),Y(726),12.38],[X(776),Y(726),12.38],.06,C.frame);
-const P=(x,t,dz)=>[X(x),yb+(yf-yb)*t,zb+(zf-zb)*t+dz];
-for(let b=0;b<3;b++){const a=xs[b]+3,c=xs[b+1]-3;for(let i=0;i<9;i++)for(let j=0;j<4;j++){const q=t=>.04-.075*Math.sin(t*Math.PI),t0=(i+j/4)/9*.96,t1=(i+(j+1)/4)/9*.96;sheet([P(a,t1,q((j+1)/4)),P(c,t1,q((j+1)/4)),P(c,t0,q(j/4)),P(a,t0,q(j/4))],.006,i%2?'#e3d8c2':'#c9b593',0,RA)}for(let i=0;i<=9;i++){const t=i/9*.96;const A=P(a,t,.03),B=P(c,t,.03);const o=V.length;bar(A,B,.012,C.steel);const e=V.splice(o);for(const v of e)RA.push(v)}
-for(let i=0;i<3;i++){const t0=i/3,t1=(i+1)/3,q=[P(a,t1,.05),P(c,t1,.05),P(c,t0,.05),P(a,t0,.05)],k=hex(C.water),nn=[0,0,1];tri(q[0],q[1],q[2],nn,k,0,RG);tri(q[0],q[2],q[3],nn,k,0,RG)}}}
+// mai ton san thuong truoc: ton xop che nua trong (tu mep dua ra ~2,5 m), nua ngoai de trong; mang nuoc mep truoc + ong D90 ve M1. Ton san phoi: mang nam trong ranh tuong sau, ong ve M2
+{const yb=553,yf=724,zb=12.885,zf=12.62,F=C.frame,P=(x,y,d=0)=>[X(x),Y(y),zb+(zf-zb)*(y-yb)/(yf-yb)+d],L=t=>406+(400-406)*t,R=t=>773+(775-773)*t;
+for(const e of [.004,.33,.665,.996])bar(P(L(0)+(R(0)-L(0))*e,yb+3,-.105),P(L(1)+(R(1)-L(1))*e,yf-5,-.105),.032,F);
+bar(P(400,717,-.15),P(775,717,-.15),.05,F);for(const x of [400,773])box(x-3,714,x+3,720,z+1.1,P(x,717)[2]-.15,F);
+sheet([P(400,yf),P(775,yf),P(773,yb),P(406,yb)],.045,'#8b9196',M.met,RA);
+{const o=V.length;for(let i=0;i<=30;i++){const e=i/30;bar(P(L(0)+(R(0)-L(0))*e,yb,.018),P(L(1)+(R(1)-L(1))*e,yf,.018),.013,'#7b8083',M.met)}for(const v of V.splice(o))RA.push(v)}
+sheet([P(402,yf-9,-.062),P(773,yf-9,-.062),P(771,yb+4,-.062),P(408,yb+4,-.062)],.012,'#c79c6c',M.wood,RA);
+{const o=V.length;for(let y=yb+12;y<yf-9;y+=8.2)bar(P(404,y,-.076),P(773,y,-.076),.004,'#7d5a3a');for(const v of V.splice(o))RA.push(v)}
+{const q=[P(400,yf),P(775,yf),P(773,yb),P(406,yb)],k=hex(C.water),nn=[0,0,1];tri(q[0],q[1],q[2],nn,k,0,RG);tri(q[0],q[2],q[3],nn,k,0,RG)}
+mangN(395.5,778,721,730.5,zf-.03,.12,'#4b4f53');ongN([[409,726,zf-.14],[409,726,z+.02]],'#e3e6e7');for(const h of [.6,1.5,2.1])box(404.5,723,413,729,z+h,z+h+.025,'#6d7376',M.met)}
 const cl=['#5f86a8','#e8e4da','#b8574a','#e0b95a','#7f9f7c','#f3f3f0'];for(const y of [150,200,250]){bar([X(480),Y(y),12.0],[X(735),Y(y),12.0],.012,C.steel);for(let x=490;x<720;x+=24+rnd()*8){const h=.5+rnd()*.35;{const c=cl[Math.floor(rnd()*6)];box(x+2,y-.7,x+15,y+.7,11.98-h,11.97,c,M.fab);if(rnd()<.6)box(x-2,y-.6,x+19,y+.6,11.98-.2,11.96,c,M.fab)}}}
 acOut(675,276,725,296,z);
 for(const [a,b] of [[412,500],[530,618],[648,736]]){box(a,787,b,801,z,z+.42,'#8d8a84');for(let x=a+5;x<b-2;x+=9){bar([X(x),Y(794),z+.4],[X(x),Y(794),z+1.05],.012,C.green2);ball(X(x),Y(794+3*rnd()),z+.62+rnd()*.1,.15,rnd()<.5?C.green:C.green2,M.leaf);ball(X(x),Y(795+4*rnd()),z+1.0+rnd()*.24,.15+.05*rnd(),rnd()<.38?C.pink:(rnd()<.5?C.green:C.green2),M.leaf)}}
@@ -665,7 +673,7 @@ rug(612,508,762,640,z,'#a9a594','#6e6a5c');{const g=GP(692,524,0,z);g.b(-62,-20,
 RBX(660,566,724,598,z+.36,z+.4,.012,'#c9b28e',M.wood);for(const x of [664,717])for(const y of [570,592])box(x,y,x+3,y+3,z,z+.36,C.dark,M.met);vase(692,582,z+.4,.18,'#d8cfc0',C.pink);arm2(650,618,Math.PI-.3,z,'#e6dfd0');arm2(738,618,Math.PI+.3,z,'#e6dfd0');
 LP(486,610,[[.3,0],[.3,.02],[.04,.03],[.04,.7],[.4,.72]],C.dark,M.met,30,z);LP(486,610,[[.45,.72],[.45,.75]],'#eae6df',M.mar,36,z);for(let i=0;i<4;i++){const a=i*Math.PI/2+.4;chair2(486+44*Math.sin(a),610-44*Math.cos(a),a,z,'#8f9a8a')}
 palm(444,546,z,1.25);palm(752,530,z,1.3,'#3c4146');palm(438,690,z,.95,'#8a5b43');
-for(let i=0;i<=22;i++){const u=i/22,x=404+368*u,w=Math.sin(u*3.1416*3);ballS(X(x),Y(727),12.24-.12*w*w,.028,'#ffe9bd',M.emit,1,6,4)}
+for(let i=0;i<=22;i++){const u=i/22,x=404+368*u,w=Math.sin(u*3.1416*3);ballS(X(x),Y(711),12.45-.08*w*w,.028,'#ffe9bd',M.emit,1,6,4)}
 for(const x of [500,680])box(x-3,498,x+3,501,z+2,z+2.2,'#ffe2a6',M.emit);cylP(676,400,.07,9.2,9.4,'#ffe2a6',M.emit,14);bar([X(676),Y(400),9.4],[X(676),Y(400),t],.006,C.dark)}
 // ---------- DEN (che do dem), moi den gioi han trong hop phong ----------
 {const w=[1,.74,.45],n=[1,.86,.68];
@@ -987,7 +995,7 @@ $('bf').onclick=()=>{const p=document.fullscreenElement?document.exitFullscreen(
 function place(){for(const l of labs){const m=lastVP,w=l.w,x=m[0]*w[0]+m[4]*w[1]+m[8]*w[2]+m[12],y=m[1]*w[0]+m[5]*w[1]+m[9]*w[2]+m[13],k=m[3]*w[0]+m[7]*w[1]+m[11]*w[2]+m[15];l.b.style.transform=`translate(${((x/k+1)/2*cv.clientWidth).toFixed(1)}px,${((1-y/k)/2*cv.clientHeight).toFixed(1)}px) translate(-50%,-50%)`}}
 // ============ ANH SANG THAT CHUP SAN 360 DO: moi goc trong phong co 1 anh ngay, 1 anh toi ============
 const PN=(()=>{const P=prog(VQ,`in vec2 u;out vec4 o;uniform sampler2D uT;uniform vec3 uR,uU,uF;uniform float uTw,uTh,uAl;void main(){vec3 d=normalize(uF+uR*u.x*uTw+uU*u.y*uTh);vec2 q=vec2(atan(d.y,d.x)/6.2831853+.5,.5-asin(clamp(d.z,-1.,1.))/3.14159265);o=vec4(textureLod(uT,q,0.).rgb,uAl);}`),
-nc=navigator.connection||{},it=nc.saveData||/2g/.test(nc.effectiveType||''),nho=LOW||it||gl.getParameter(gl.MAX_TEXTURE_SIZE)<4096,V='e86b9bf5',C=new Set();let T=null,co='',net=0,dang='',loi='',al=0,ve='',eye0=null;
+nc=navigator.connection||{},it=nc.saveData||/2g/.test(nc.effectiveType||''),nho=LOW||it||gl.getParameter(gl.MAX_TEXTURE_SIZE)<4096,V='9994e687',C=new Set();let T=null,co='',net=0,dang='',loi='',al=0,ve='',eye0=null;
 const key=()=>lvl+'.'+(plc+1)+(ngt?'n':''),tai=async(k,m)=>{if(location.protocol==='file:'){const u=await new Promise((r,x)=>{(window.PNJ??={})[k]=r;const s=document.createElement('script');s.src='nha_3d_anh/'+k+'.js';s.onerror=()=>{s.remove();x(Error('thieu '+k))};s.onload=()=>s.remove();document.head.append(s)}),i=new Image();i.src=u;await i.decode();return i}
 const r=await fetch('anh360/'+k+(m?'_m':'')+'.webp?v='+V);if(!r.ok)throw Error(r.status);return createImageBitmap(await r.blob())},
 nap=(i,k,n)=>{if(!T){T=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,T);for(const [a,b] of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.REPEAT],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b)}gl.bindTexture(gl.TEXTURE_2D,T);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,i);i.close?.();if(co!==k)al=0;co=k;net=n;ve=''},
