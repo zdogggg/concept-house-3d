@@ -309,7 +309,7 @@ const cayM=(x,y,s,q)=>cayN(x,y,s,q);
 const bui=(x,y,z,r,c,sq=.8)=>ballS(x,y,z,r,c,M.leaf,sq,7,5);
 // ---- E1: nha 3 tang sat vach ben phai
 {const a=X(795),b=a+5,W='#dfe0dc',D='#5d6b70';R(a,-.45,b,10,-.3,10.4,W);R(a,-.62,a+1.15,-.45,3.4,10.95,D);R(a,-.45,b,10,10.4,10.5,'#c9c6be');for(const [p,q,r,s] of [[a,-.45,b,-.3],[a,9.85,b,10],[b-.15,-.3,b,9.85]])R(p,q,r,s,10.5,11.1,W);
-R(a+.2,5,b-.3,9.7,10.5,12.9,W);R(a,4.7,b,9.85,12.9,13.05,'#c9c6be');cs(a+.8,a+1.7,10.55,12.6,5,-1,'#33383b',1);bon(a+3.6,7.5,13.05);
+R(a+.2,5,b-.3,9.7,10.5,12.9,W);R(a,4.7,b,9.85,12.9,13.05,'#c9c6be');cs(a+.8,a+1.7,10.55,12.6,5,-1,'#33383b',1);
 cuon(a+1.3,b-.35,2.7,-.45,'#b9bec0');cs(a+.25,a+.95,.05,2.5,-.45,-1,'#33383b',1);R(a,-1.5,b,-.45,3.25,3.4,W);for(const z of [3.6,7]){bc(a+1.15,b,-.45,1.05,z,W);cs(a+1.55,b-.4,z+.05,z+2.5,-.45,-1,'#33383b',3);cs(a+.3,a+.85,z+.5,z+2.4,-.62,-1,'#33383b',1)}
 hoa(a+1.4,b-.3,-1.28,3.6,3);hoa(a+2.6,b-.3,-1.28,7,2);rao(a+.02,b,'#dcd9d1',0,a+1.6,b-.3,'#3a4044');for(const z of [1,4.4,7.8])csX(b,1,2.5,3.7,z,z+1.3);
 palm(792+45,830,-.22,1.5,'#7a6a5a');cat([a,-1.5,-.3],[b,10,13],KE)}
@@ -360,7 +360,7 @@ for(let i=0;i<70*N;i++){const x=-170+340*(i+r())/(70*N),k=3+2.6*r(),y=DF(x)-89-8
 for(let i=0;i<34;i++){const x=-330+i*20,k=11+7*r();ballS(x,DF(x)-190-30*r(),-5,k,'#6d8a62',M.leaf,.95,9,6)}cat([-900,34,0],[-900,34,1])}}
 // ---- go chan nuoc cua so: tren dua 10 cm, duoi dua 5 cm, mat doc ra ngoai
 {const x1=y=>441.5+(y-93)*8/379,go=(X0,a,b,z0,z1)=>{const q=(m,d)=>[[X0(a-m)-d,a-m],[X0(b+m)-d,b+m],[X0(b+m)+.5,b+m],[X0(a-m)+.5,a-m]];solid(q(5,6.5),[z1+.05,z1+.05,z1+.05,z1+.05],[z1+.09,z1+.09,z1+.115,z1+.115],C.wall);solid(q(3,3.4),[z0-.055,z0-.055,z0-.055,z0-.055],[z0-.018,z0-.018,z0,z0],C.wall)};
-go(x1,172,224,1,1.45);go(x1,412,445,1.6,2.2);go(Wx,214,292,4.6,5.7);go(Wx,412,445,5.2,5.8);go(Wx,228,300,7.9,9.2);go(Wx,412,445,8.5,9.1);go(Wx,503,718,7.8,9.6);
+go(x1,172,224,1,1.45);go(x1,412,445,1.6,2.2);go(Wx,214,292,4.6,5.7);go(Wx,412,445,5.2,5.8);go(Wx,228,300,7.9,9.2);go(Wx,412,445,8.5,9.1);go(Wx,510,711,7.9,9.1);
 solid([[538,803.5],[778,803.5],[778,807.6],[538,807.6]],[4.34,4.34,4.34,4.34],[4.4,4.4,4.38,4.38],C.wall)}
 // ---- 3 cuc nong xep thang hang tren tuong hong tang 2, cach deu 30 cm; mieng thoat mui bep o tuong sau
 {const a=Math.atan2(1,-.07445),zb=4.2,dn=(yc,w,h,d)=>{const g=GP(Wx(yc),yc,a,zb),y1=6+d,R=h*.41,fx=-w*.1;g.b(-w/2,6,w/2,y1,0,h,.02,'#e9e8e3',M.gls);const p=g.w(fx,y1),nx=-Math.sin(a),ny=-Math.cos(a);discW(p[0],p[1],zb+h/2,nx,ny,R,.006,'#2c3033',M.met,36);discW(p[0]+nx*.006,p[1]+ny*.006,zb+h/2,nx,ny,R*.2,.008,'#b9bcbb',M.met,20);
@@ -582,7 +582,7 @@ for(const [m,n,h,k] of [[p,p+g,.03,HC-.05],[q-g,q,.03,HC-.05],[p+g,q-g,.03,.13],
 box(p+g,ya+1.2,q-g,ya+1.7,z+.13,z+HC-.13,C.water,0,G);
 const h=i?q-g+1.3:p+1.3;if(!i)box(h,ya-1.1,h+1.8,ya,z+.85,z+1.25,C.gold,M.met);box(h,yb,h+1.8,yb+1.1,z+.85,z+1.25,C.gold,M.met)}}
 RBX(538.4,596,539.4,612,z+2.42,z+2.68,.006,'#f2f2f0',M.gls);for(let i=0;i<4;i++)box(539.4,598,539.8,610,z+2.46+i*.05,z+2.48+i*.05,C.grey);
-{const g=(a,b,z0,z1,col=C.wall,m=0)=>prism([[Wx(a),a],[Wx(a)+8,a],[Wx(b)+8,b],[Wx(b),b]],z+z0,z+z1,col,m);g(493,731,0,.9);g(493,731,2.7,2.93);for(const [a,b] of [[493,503],[568,578],[643,653],[718,731]])g(a,b,.9,2.7);for(const [a,b] of [[503,568],[578,643],[653,718]])breeze([Wx(a)+4,a],[Wx(b)+4,b],z+.9,z+2.7,'#efece4')}
+{const g=(a,b,z0,z1,col=C.wall,m=0)=>prism([[Wx(a),a],[Wx(a)+8,a],[Wx(b)+8,b],[Wx(b),b]],z+z0,z+z1,col,m);g(493,731,0,1.0);g(493,731,2.2,2.93);for(const [a,b] of [[493,510],[601,620],[711,731]])g(a,b,1.0,2.2);for(const [a,b] of [[510,601],[620,711]])breeze([Wx(a)+4,a],[Wx(b)+4,b],z+1.0,z+2.2,'#efece4')}
 prism([[Wx(716),716],[Wx(716)+15,716],[Wx(731)+15,731],[Wx(731),731]],z,t,C.wall);prism([[Wx(493),493],[Wx(493)+11,493],[405,731],[394,731]],t-.35,t,C.wall);box(394,721,528,731,t-.35,t,C.wall);
 rail([[630,376],[630,426]],z);
 // ---- PN02: giuong sat tuong Dong, 1 tab, tu ao doc tuong sau, ban trang diem canh cua so
@@ -995,7 +995,7 @@ $('bf').onclick=()=>{const p=document.fullscreenElement?document.exitFullscreen(
 function place(){for(const l of labs){const m=lastVP,w=l.w,x=m[0]*w[0]+m[4]*w[1]+m[8]*w[2]+m[12],y=m[1]*w[0]+m[5]*w[1]+m[9]*w[2]+m[13],k=m[3]*w[0]+m[7]*w[1]+m[11]*w[2]+m[15];l.b.style.transform=`translate(${((x/k+1)/2*cv.clientWidth).toFixed(1)}px,${((1-y/k)/2*cv.clientHeight).toFixed(1)}px) translate(-50%,-50%)`}}
 // ============ ANH SANG THAT CHUP SAN 360 DO: moi goc trong phong co 1 anh ngay, 1 anh toi ============
 const PN=(()=>{const P=prog(VQ,`in vec2 u;out vec4 o;uniform sampler2D uT;uniform vec3 uR,uU,uF;uniform float uTw,uTh,uAl;void main(){vec3 d=normalize(uF+uR*u.x*uTw+uU*u.y*uTh);vec2 q=vec2(atan(d.y,d.x)/6.2831853+.5,.5-asin(clamp(d.z,-1.,1.))/3.14159265);o=vec4(textureLod(uT,q,0.).rgb,uAl);}`),
-nc=navigator.connection||{},it=nc.saveData||/2g/.test(nc.effectiveType||''),nho=LOW||it||gl.getParameter(gl.MAX_TEXTURE_SIZE)<4096,V='d5040b4d',C=new Set();let T=null,co='',net=0,dang='',loi='',al=0,ve='',eye0=null;
+nc=navigator.connection||{},it=nc.saveData||/2g/.test(nc.effectiveType||''),nho=LOW||it||gl.getParameter(gl.MAX_TEXTURE_SIZE)<4096,V='b42be991',C=new Set();let T=null,co='',net=0,dang='',loi='',al=0,ve='',eye0=null;
 const key=()=>lvl+'.'+(plc+1)+(ngt?'n':''),tai=async(k,m)=>{if(location.protocol==='file:'){const u=await new Promise((r,x)=>{(window.PNJ??={})[k]=r;const s=document.createElement('script');s.src='nha_3d_anh/'+k+'.js';s.onerror=()=>{s.remove();x(Error('thieu '+k))};s.onload=()=>s.remove();document.head.append(s)}),i=new Image();i.src=u;await i.decode();return i}
 const r=await fetch('anh360/'+k+(m?'_m':'')+'.webp?v='+V);if(!r.ok)throw Error(r.status);return createImageBitmap(await r.blob())},
 nap=(i,k,n)=>{if(!T){T=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,T);for(const [a,b] of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.REPEAT],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b)}gl.bindTexture(gl.TEXTURE_2D,T);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,i);i.close?.();if(co!==k)al=0;co=k;net=n;ve=''},
