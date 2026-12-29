@@ -390,20 +390,20 @@ prism([[441,93],[764,93],[772,472],[781,731],[394,731],[413,471],[449,471]],-.5,
 finish([[452,104],[753,104],[760,318],[457,318]],0,'#efefed',M.por);finish([[545,318],[760,318],[769,721],[404,721],[424,483],[545,483]],0,'#efefed',M.por);finish([[457,318],[545,318],[545,366],[457,366]],0,'#efefed',M.por);finish([[457,376],[537,376],[537,471],[457,471]],0,'#efefed',M.por);
 hw(441.5,763.5,93,104,z,t);east(93,731,z,t);
 wall([441.5,93],[449.5,472],[453,93],[457.5,472],z,t,[op(172,224,93,472,{z0:1.0,z1:1.45,n:2}),op(412,445,93,472,{z0:1.6,z1:2.2,n:1})]);
-hw(412,545.4,471.5,483,z,t);wall([413,472],[394,731],[424,472],[405,731],z,t);
-hw(394,781,721,731,z,t,[{x0:488,x1:677,z0:0,z1:3.12,k:'gap'}]);
-hw(453.5,545.4,366,376,z,t,[],C.in);vw(536.8,545.4,376,471.5,z,t,[{y0:395,y1:443,z0:0,z1:2.1,k:'gap'}],C.in);prism([[545.4,395],[545.4,393],[592,378],[592,380]],0,2.08,C.white);
+hw(412,522.5,471.5,483,z,t);wall([413,472],[394,731],[424,472],[405,731],z,t);
+hw(394,781,721,731,z,t,[{x0:488,x1:677,z0:0,z1:3.02,k:'gap'}]);
+hw(453.5,522.5,366,376,z,t,[],C.in);vw(516,522.5,376,471.5,z,t,[],C.in);finish([[522,366],[546,366],[546,484],[522,484]],0,'#efefed',M.por);box(487,451,516,471.5,0,t,C.in);box(457.5,451,487,471.5,0,1.08,C.in);box(457.5,450.4,487,471.5,1.08,1.1,'#e9e5de',M.mar);{const RC='#a89c89';for(const y of [379,425])box(522.3,y-.18,523.35,y+.18,.0,2.966,RC);box(522.3,366,523.35,483,2.098,2.104,RC);box(522.3,379,523.4,425,0,.014,'#6d6559');for(const [a,b,c,d] of [[378.6,379,.01,2.1],[425,425.4,.01,2.1],[378.6,425.4,2.095,2.1]])box(514.9,a,516.1,b,c,d,RC);box(514.9,379,516.1,425,0,.014,'#6d6559');box(512.6,383,516,385.2,.98,1.01,C.steel,M.met);box(512.6,383,513.4,391,.98,1.01,C.steel,M.met)}
 // chan tuong op gach
 prism([[393,732.5],[394,731],[488,731],[488,732.5]],-.1,.6,'#868b87',M.the);prism([[412,471],[413,471],[394,731],[393,732.5]],-.1,.6,'#868b87',M.the);prism([[440.3,93],[441.5,93],[449.5,471],[448.3,471]],-.1,.6,'#868b87',M.the);
 box(417,732,466,733,1.1,2.6,'#c9c0b0');box(430,733,453,733.8,1.7,2.05,C.frame);
 box(394,731,781,790,-.06,-.02,'#c5b9a5',M.tile);
 // cua chinh: Xingfa he 55 den, 4 canh kinh deu nhau + o kinh co dinh phia tren, tay nam dai mau dong
-{const F='#26292b';box(488,722,492,730,0,3.12,F);box(673,722,677,730,0,3.12,F);box(492,722,673,730,3.06,3.12,F);box(492,722,673,730,2.56,2.64,F);box(492,722,673,730,0,.03,F);
-box(492,725.5,673,726.5,2.64,3.06,C.water,0,G);
+{const F='#26292b';box(488,722,492,730,0,3.02,F);box(673,722,677,730,0,3.02,F);box(492,722,673,730,2.96,3.02,F);box(492,722,673,730,2.56,2.64,F);box(492,722,673,730,0,.03,F);
+box(492,725.5,673,726.5,2.64,2.96,C.water,0,G);
 const w=45.25,D='#2e3235';for(let i=0;i<4;i++){const a=492+i*w,b=a+w,k=.35,s=5.2;for(const [p,q,z0,z1] of [[a+k,a+s,.035,2.555],[b-s,b-k,.035,2.555],[a+s,b-s,.035,.135],[a+s,b-s,2.47,2.555]])box(p,723.2,q,729.2,z0,z1,D);
 for(const [p,q,z0,z1] of [[a+s,a+s+.8,.135,2.47],[b-s-.8,b-s,.135,2.47],[a+s+.8,b-s-.8,.135,.148],[a+s+.8,b-s-.8,2.457,2.47]])box(p,724.4,q,728,z0,z1,'#16181a');
 box(a+s,725.8,b-s,726.4,.135,2.47,C.water,0,G);if(i===1||i===2){const h=i===1?b-3.6:a+1.8;for(const [y0,y1,m0,m1] of [[731,732.8,729.2,731],[719.6,721.4,721.4,723.2]]){box(h,y0,h+1.8,y1,.75,1.95,C.gold,M.met);box(h,m0,h+1.8,m1,.85,.88,C.gold,M.met);box(h,m0,h+1.8,m1,1.82,1.85,C.gold,M.met)}if(i===2)box(h-.2,729.2,h+2.2,730,1.0,1.16,'#0f1112',M.scr)}}
-for(const [a,b] of [[474,488],[677,691]]){box(a,731,b,735,-.02,3.2,C.stone,M.tile);}box(488,731,677,735,3.12,3.2,C.stone,M.tile);for(const x of [486.6,677.2])box(x,733,x+1.2,734.6,.1,3.1,'#ffe2a6',M.emit);box(474,735,691,752,-.06,.0,C.stone,M.tile)}
+for(const [a,b] of [[474,488],[677,691]]){box(a,731,b,735,-.02,3.12,C.stone,M.tile);}box(488,731,677,735,3.02,3.12,C.stone,M.tile);for(const x of [486.6,677.2])box(x,733,x+1.2,734.6,.1,3.0,'#ffe2a6',M.emit);box(474,735,691,752,-.06,.0,C.stone,M.tile)}
 // ---- trang tri canh cua chinh: vach lam go den hat, bon luoi ho, chau cay; ben kia 1 chau can doi
 {box(691,731,782,733.4,-.06,3.2,'#868b87',M.the);
 box(731.5,733.4,740.5,738,1.95,2.2,C.dark,M.met);for(const z of [1.945,2.2])box(732.5,734,739.5,737.4,z,z+.006,'#fff0cf',M.emit);
@@ -440,7 +440,7 @@ box(708.5,146,750,146.5,.62,2.29,C.water,0,G);for(const x of [708.5,728.6,748.8]
 RBX(643,214,751,262,.71,.75,.018,'#e9e5de',M.mar);for(const x of [664,730]){RBX(x-3,222,x+3,254,.04,.71,.01,C.dark,M.met);RBX(x-10,220,x+10,256,0,.04,.01,C.dark,M.met)}box(654,231,740,245,.75,.754,'#8f8168',M.fab);
 for(const x of [663,697,731])for(const [y,s] of [[224,1],[252,-1]]){LP(x,y,[[.06,.0],[.12,.012]],'#faf8f4',M.gls,24,.751);LP(x,y,[[.045,.012],[.075,.03]],'#dcd3c2',M.gls,20,.751);LP(x+9,y+s*5,[[.03,0],[.004,.006],[.004,.07],[.03,.1],[.026,.16]],'#e3ecf0',M.gls,12,.751)}vase(697,238,.754,.2,'#39444a',C.pink);LP(680,238,[[.05,0],[.1,.05]],C.gold,M.met,20,.754);for(let i=0;i<4;i++)ballS(X(680)+.04*Math.cos(i*1.6),Y(238)+.04*Math.sin(i*1.6),.83,.032,i%2?'#c65a2b':'#7f9b3f',M.gls);
 // den tha thanh dai + 6 ghe go lung thang
-{const cz=3.0,A='#24282b',Gd=C.gold,ty=238;for(const x of [668,726])bar([X(x),Y(ty),1.62],[X(x),Y(ty),cz],.003,A,M.met);RBX(662,236,732,240,cz-.03,cz,.004,A,M.met);RBX(655,236.6,739,239.4,1.575,1.62,.008,A,M.met);box(656,237,738,239,1.566,1.576,'#fff1d6',M.emit);for(const x of [655,737.4])RBX(x-.4,236.2,x+2,239.8,1.57,1.625,.004,Gd,M.met);
+{const cz=3.42,A='#24282b',Gd=C.gold,ty=238;for(const x of [668,726])bar([X(x),Y(ty),1.62],[X(x),Y(ty),cz],.003,A,M.met);RBX(662,236,732,240,cz-.03,cz,.004,A,M.met);RBX(655,236.6,739,239.4,1.575,1.62,.008,A,M.met);box(656,237,738,239,1.566,1.576,'#fff1d6',M.emit);for(const x of [655,737.4])RBX(x-.4,236.2,x+2,239.8,1.57,1.625,.004,Gd,M.met);
 const seat=(cx,cy,ang)=>{const c='#8f6848',g=GP(cx,cy,ang,0);
 g.b(-13,-12.5,13,13,.41,.44,.008,c,M.wood);g.b(-12,-10.6,12,12.2,.435,.475,.018,'#e4dac8',M.fab);
 for(const e of [-1,1]){g.b(e*11.9-1.1,10.6,e*11.9+1.1,12.8,0,.42,.004,c,M.wood);g.t([e*11.9,-11.8,0],[e*11.9,-11.6,.44],.017,c,M.wood);g.t([e*11.9,-11.6,.42],[e*11.9,-14.4,.86],.016,c,M.wood);g.b(e*11.9-.6,-11,e*11.9+.6,11,.34,.375,.003,c,M.wood)}g.b(-11.5,11,11.5,12.2,.345,.385,.003,c,M.wood);
@@ -472,7 +472,16 @@ box(x0+1,yf+1.5,x1,yb,0,.07,'#2a2623');box(x0,yb-1,x1,yb,.07,2.1,BD,BM);
 // nap be nuoc
 box(633,335,659,361,-.2,.0145,'#b4b8ba',M.met);box(634,336,658,360,-.2,.0165,'#ebebe9',M.gls);box(645,337.4,647,338.4,-.2,.018,'#8b9092',M.met);box(645,357.6,647,358.6,-.2,.018,'#8b9092',M.met);}
 // ---- WC 01
-vanity(459,380,487,404,0);toilet2(458,447,0);towel(500,471,516,0,'#8fa3a0');
+{const cx=X(487),cy=Y(450.6);RBX(474,440.6,500,450.6,.38,.8,.03,'#fbfbf9',M.gls);rb(cx,cy+.36,.2,.17,.25,.2,.14,'#fbfbf9',M.gls);rb(cx,cy+.38,.415,.185,.25,.022,.02,'#f2f2f0',M.gls);box(484,443,490,447,.8,.81,C.steel,M.met);RBX(457.8,376.4,480,393,.72,.86,.02,'#fbfbf9',M.gls);box(460,379.5,477.5,390.5,.861,.8615,'#dfe3e4',M.gls);bar([X(468.7),Y(377.6),.86],[X(468.7),Y(377.6),1.02],.011,C.gold,M.met);bar([X(468.7),Y(377.6),1.02],[X(468.7),Y(383),1.0],.009,C.gold,M.met);box(459,376,479,376.5,1.16,1.86,'#fff2d8',M.emit);box(459.8,376.4,478.2,377,1.18,1.84,'#c3d2d9',M.met);box(457.5,418,459,428,.66,.68,C.gold,M.met);cylP(461,423,.05,.6,.7,'#fbfbf9',0,16);bar([X(511),Y(451),1.25],[X(495),Y(451),1.25],.008,C.gold,M.met);box(496,449.6,509,450.4,.86,1.25,'#8fa3a0',M.fab)}
+// ---- TU DIEN, TU MANG, 3 ROUTER WIFI
+{const RC='#a89c89',DC='#eae3d6',K=k=>k*100,vien=(x,y0,y1,z0,z1,k,t)=>{box(x,y0,x+.6,y1,z0,z1,DC,K(k));for(const [a,b,c,d] of [[y0,y0+.35,z0,z1],[y1-.35,y1,z0,z1],[y0,y1,z0,z0+.006],[y0,y1,z1-.006,z1]])box(x+(t<0?-.12:.6),a,x+(t<0?0:.72),b,c,d,RC,K(k))},
+// router: than trang 24 x 15 cm treo tuong (mat tuong x), 4 rau den, den xanh
+rt=(x,y,z,k)=>{RBX(x,y-7.8,x+2.2,y+7.8,z,z+.15,.012,'#f6f6f4',K(k)+M.gls);for(const d of [-6.4,-2.4,2.4,6.4]){bar([X(x+1.1),Y(y+d),z+.14],[X(x+1.1),Y(y+d*1.28),z+.33],.0065,'#1d2023',K(k))}for(let i=0;i<4;i++)box(x+2.2,y-3+i*2,x+2.3,y-2.2+i*2,z+.035,z+.046,'#7dff9a',K(k)+M.emit)};
+rt(522.6,463,2.42,1);rt(537.1,402,3.6+2.25,2);rt(537.1,402,6.9+2.25,3);
+vien(761.9,486,508,1.42,1.88,1,-1);vien(537,424,441,3.6+1.42,3.6+1.8,2,1);vien(537,424,441,6.9+1.42,6.9+1.8,3,1);box(613,486.4,628,487.1,10.2+1.42,10.2+1.8,DC,K(4));
+// tu mang am tuong, mat phong khach, canh phang co khe thoang
+box(455,482.9,485,483.5,1.42,1.92,DC,K(1));for(const [a,b,c,d] of [[455,455.35,1.42,1.92],[484.65,485,1.42,1.92],[455,485,1.42,1.426],[455,485,1.914,1.92]])box(a,483.5,b,483.62,c,d,RC,K(1));for(let i=0;i<4;i++)box(459,483.5,481,483.62,1.46+i*.025,1.468+i*.025,RC,K(1));if(/[#&]motu=1/.test(location.hash)){box(456,483.5,484,484,1.44,1.90,'#3a3f44',K(1));box(458,484,482,485.4,1.78,1.8,'#c9cdd0',K(1));RBX(460,484,480,487.5,1.8,1.835,.004,'#f3f3f1',K(1)+M.gls);RBX(459,484,481,487,1.6,1.645,.004,'#2b4a72',K(1)+M.met);for(let i=0;i<8;i++){box(460.4+i*2.5,487,462.2+i*2.5,487.15,1.61,1.63,'#0d0f12',K(1));if(i<4)bar([X(461.3+i*2.5),Y(487.4),1.62],[X(462+i*2.5),Y(486.5),1.46],.004,['#1f6fd1','#2e9d4a','#5e35b1','#d81b60'][i],K(1))}}}
+
 // ---- PHONG KHACH
 rug(572,548,690,692,0,'#c8bda9','#7d6f5d');
 {const s='#b3aca0',t='#a59e92';RBX(694,547,760,684,.09,.27,.035,t,M.fab);for(let k=0;k<3;k++){const a=555+k*40,b=a+39.6;RBX(690,a,744,b,.26,.455,.075,s,M.fab);goi(744.5,a+19.8,.665,Math.PI,.20,.63,.50,.25,s)}
@@ -491,14 +500,15 @@ w.R(c-.41,c+.41,2.5,2.8,.03,.24,'#f7f7f4',M.gls);w.R(c-.39,c+.39,2.5,2.53,.24,.2
 for(const s of [-1,1]){const p=w.P(c+s*1.55,.25);palm(p[0]*S+OX,OY-p[1]*S,0,1.05)}}
 art(WL([759,690],[757.4,600]),.85,1.25,.62,.82,'#b0603f');art(WL([757.4,600],[756.4,540]),.42,1.25,.62,.82,'#4d6b74');
 
-fan(590,608,3.45);
+fan(587,600,3.42);
 // tran giat cap + den khe
-{const r=(a,b,c,d)=>box(a,b,c,d,3.24,3.476,'#fbfaf6');r(446,497,760,514);r(446,703,764,720);r(425,497,446,720);r(728,514,764,703);box(446,514,728,515.2,3.3,3.32,'#ffe9bd',M.emit);box(446,701.8,728,703,3.3,3.32,'#ffe9bd',M.emit);box(446,515,447.2,702,3.3,3.32,'#ffe9bd',M.emit);box(726.8,515,728,702,3.3,3.32,'#ffe9bd',M.emit)}
-dl(3.474,[475,545],[590,545],[690,545],[475,672],[590,672],[690,672],[566,350],[566,430]);
-ceil([[455,104],[753,104],[758,318],[457,318]],3.15);
-{const T='#fbfaf6',N='#fff7ea';prism([[461.5,111],[745.5,111],[750.5,309],[464,309]],2.99,3.04,T);box(456,316.6,660,318.4,2.99,3.48,T);
-const q=(x,y)=>x+(y-104)*.0119*0+(y-104)*(4.5/379);box(454,104.1,752,104.9,2.995,3.05,N,M.emit);box(457,315.6,757,316.4,2.995,3.05,N,M.emit);prism([[q(454,104),104],[q(454.9,104),104],[q(454.9,316),316],[q(454,316),316]],2.995,3.05,N,M.emit);prism([[Ex(104)-12.5,104],[Ex(104)-11.7,104],[Ex(316)-11.7,316],[Ex(316)-12.5,316]],2.995,3.05,N,M.emit);
-dl(2.989,[515,160],[515,205],[515,270],[595,170],[595,260]);}
+{const TM='#fbfaf6',LE='#ffeec6',ZT=2.965,xl=y=>423-(y-483)*18/238,xr=y=>762+(y-483)*7/238,kl=y=>455+(y-104)*2/214,kr=y=>753+(y-104)*5/214,
+// khung tran quanh 1 o giat cap: L,R = mep trai, phai theo y
+khung=(L,R,y0,y1,[a,b,c,d])=>{const q=(p)=>prism(p,ZT,3.476,TM);q([[L(y0),y0],[R(y0),y0],[R(b),b],[L(b),b]]);q([[L(d),d],[R(d),d],[R(y1),y1],[L(y1),y1]]);q([[L(b),b],[a,b],[a,d],[L(d),d]]);q([[c,b],[R(b),b],[R(d),d],[c,d]]);
+prism([[a,b],[c,b],[c,d],[a,d]],3.417,3.42,TM);for(const [e,f,g,h] of [[a,b,c,b+.9],[a,d-.9,c,d],[a,b,a+.9,d],[c-.9,b,c,d]])box(e,f,g,h,3.30,3.325,LE,M.emit);for(const [e,f,g,h] of [[a,b,c,b+.35],[a,d-.35,c,d],[a,b,a+.35,d],[c-.35,b,c,d]])box(e,f,g,h,2.963,2.985,'#d9d5cb')};
+khung(xl,xr,485,686,[446,530,728,670]);khung(()=>523,()=>630,318,485,[552,352,604,462]);khung(kl,kr,104,318,[540,160,738,290]);prism([[457,318],[523,318],[523,366],[457,366]],ZT,3.476,TM);
+dl(2.966,[475,508],[587,508],[700,508],[475,678],[587,678],[700,678],[578,335],[578,474],[512,160],[512,215],[512,270],[595,144],[690,144],[600,304],[697,304]);box(410,686,767,719.6,2.965,3.476,'#fbfaf6');box(410,685.6,767,686,2.965,2.98,'#d8d5cc');for(const [a,b,c,d] of [[458,688,707,688.5],[458,711.5,707,712],[458,688,458.5,712],[706.5,688,707,712],[486,714.2,679,717.6]])box(a,b,c,d,2.961,2.966,c-a>180&&b>713?'#3a3d40':'#a9a69d');for(const [a,b] of [[479,487.6],[677.4,686]])box(a,717.8,b,719.6,0,2.965,'#e9e2d5');box(688,717.6,692,719.6,1.22,1.36,'#f4f3ef',M.gls);if(/[#&]cuon=1/.test(location.hash)){box(486,713.6,679,714.8,.04,2.965,'#b9bec2',M.met);for(let i=0;i<37;i++)box(486,713.2,679,713.6,.06+i*.078,.066+i*.078,'#6f757a');box(486,713,679,715.4,0,.05,'#3a3d40',M.met);for(const [a,b] of [[479,486.4],[678.6,686]])box(a,712.6,b,719.6,0,2.965,'#8d9397',M.met)}}
+ceil([[455,104],[753,104],[758,318],[457,318]],3.48);
 ceil([[457,318],[630,318],[630,483],[457,483]],3.48);ceil([[423,483],[762,483],[769,721],[405,721]],3.48);}
 // ---------- SAN T2 + BAN CONG ----------
 function balcony(z){prism([[394,731],[781,731],[786.5,802],[388.5,802]],z-TS,z-.03,C.slab);prism([[388,802],[786.8,802],[786.8,806],[388,806]],z-.38,z,C.wall);prism([[393.5,731],[397,731],[391.5,806],[388,806]],z-.38,z,C.wall);prism([[778,731],[781.5,731],[787,806],[783.5,806]],z-.38,z,C.wall);prism([[394,731],[781,731],[786.5,802],[388.5,802]],z-.03,z-.018,'#dcdbd7',M.tile)}
@@ -638,11 +648,11 @@ box(531,731,537,734,z+2.05,z+2.25,'#ffe2a6',M.emit);}
 // ---------- SAN THUONG + TUM ----------
 floorSlab(10.2,731);
 {const z=10.2,t=13.1-TS;
-finish([[452,104],[753,104],[757,302],[438,302]],z-.01,C.tile2,M.tile);finish([[438,313],[630,313],[630,487],[424,487]],z,'#efefed',M.por);
+finish([[452,104],[753,104],[757,302],[438,302]],z-.01,'#94938e',24);finish([[438,313],[630,313],[630,487],[424,487]],z,'#efefed',M.por);
 // tuong san thuong xay dac cao 1,1 m, goc phai bo cong R 0,7 m tren mat bang, 2 chi tuong mau xam den
 {const CX=738.3,CY=766,N=22,arc=(R,k)=>[CX+R*Math.cos(k/N*Math.PI/2),CY+R*Math.sin(k/N*Math.PI/2)],T='#4b4f53';
 // ban san va lop gach cung bo theo
-{const s=[[393,731],[781.5,731]],f=[[412,498],[762,498],[771,731]];for(let k=0;k<=N;k++){s.push(arc(46,k));f.push(arc(39.5,k))}s.push([387.5,812]);f.push([396,805.5],[402,731]);prism(s,z-.14,z-.001,C.slab);finish(f,z-.01,'#d5d4d0',M.tile)}
+{const s=[[393,731],[781.5,731]],f=[[412,498],[762,498],[771,731]];for(let k=0;k<=N;k++){s.push(arc(46,k));f.push(arc(39.5,k))}s.push([387.5,812]);f.push([396,805.5],[402,731]);prism(s,z-.14,z-.001,C.slab);finish(f,z-.01,'#94938e',24)}
 // dai tuong: d0,d1 = lui vao / nho ra so voi mat ngoai (don vi mat bang)
 const dai2=(d0,d1,z0,z1,c)=>{const P=d=>{const p=[[781.5+d-(d<-3?1.2:0),725]];for(let k=0;k<=N;k++)p.push(arc(46+d,k));p.push([387.5-(d>0?d:0),812+d]);return p},a=P(d0),b=P(d1);for(let i=0;i+1<a.length;i++)prism([a[i],b[i],b[i+1],a[i+1]],z+z0,z+z1,c)};
 dai2(-7,0,-.3,1.1,C.wall);dai2(-8.2,1.4,1.1,1.15,T);dai2(-1,.9,.70,.735,T);
@@ -744,12 +754,13 @@ else if(m==8){float w=no(q*vec2(260.,240.))*(1.-smoothstep(.002,.012,px));a*=.9+
 else if(m==9){vec2 u=q*2.1+vN.xy*3.;float v=abs(no(u+no(u*2.3)*1.7)-.5),v2=abs(no(u*2.7+4.+no(u*5.)*1.2)-.5);a*=mix(.86,1.,smoothstep(0.,.07,v))*mix(.93,1.,smoothstep(0.,.06,v2));if(abs(n.z)>.5&&vP.z<.1){vec2 f=fract(q/.8);a*=mix(.86,1.,step(.004,f.x)*step(.004,f.y));}}
 else if(m==10){float S=.42;float cx=q.x/S,id=floor(cx),f=fract(cx),up=mod(id,2.)<.5?f:1.-f;float y=q.y+up*S*.9,w=.105,b=floor(y/w);float e=min(fract(y/w),1.-fract(y/w))*w,e2=min(f,1.-f)*S,ln2=smoothstep(0.,.003+px*.6,min(e,e2));float t=h2(vec2(b,id));a*=(.80+.32*t)*mix(.72,1.,ln2);a*=.95+.12*no(vec2((q.x*(mod(id,2.)<.5?1.:-1.)+q.y)*9.,y*90.))*(1.-smoothstep(.004,.02,px));}
 else if(m==19){vec2 b=q/vec2(.023,.16),f=fract(b);float k=1.-smoothstep(.005,.016,px),t=h2(floor(b)),e=f.x-.5;float g=step(.07,f.x)*step(f.x,.93)*step(.018,f.y);a*=mix(1.,.86+.28*t,.6*k+.25);a*=mix(.80,mix(.22,(1.08-1.5*e*e)*(.80+.42*no(q*260.)*(1.-smoothstep(.002,.006,px))),g),k);vec3 u=abs(n.x)>abs(n.y)?vec3(0.,1.,0.):vec3(1.,0.,0.);n=normalize(n+u*e*1.1*k*g);}
+else if(m==24){vec2 f=abs(fract((q+vec2(.35,.55))/2.5)-.5)*2.5;float w=.004+px*.5;a*=(.90+.13*no(q*.8)+.07*no(q*3.1)+.05*no(q*17.)*(1.-smoothstep(.01,.05,px)))*mix(mix(.55,1.,step(w,1.25-f.x)*step(w,1.25-f.y)),1.,smoothstep(.02,.08,px));}
 else if(m==18){vec2 f=fract(q/.8);float w=.0022+px*.5;float g=step(w/.8,f.x)*step(w/.8,f.y);a*=mix(.80,1.,mix(g,.985,smoothstep(.004,.03,px)))*(.985+.03*h2(floor(q/.8)))*(.985+.03*no(q*1.6));}
 else if(m==23){vec3 p=vP;a*=(.80+.30*no(q*vec2(1.1,.8)))*(.90+.18*no(q*vec2(9.,1.3)))*(.93+.12*no(q*28.))*mix(.72,1.,smoothstep(-.35,.45,p.z+.25*no(q*3.)));a*=mix(.75,1.,step(.012,fract(p.x/4.+.5)));}
 else if(m==13){a*=.86+.2*no(q*150.)*(1.-smoothstep(.004,.02,px))+.05*step(.5,fract((q.x+q.y)*6.))+.05*step(.5,fract((q.x-q.y)*6.));}
 else if(m==14){float t=no(q*2.6+a.rg*17.),u=no(q*vec2(5.,2.)+a.gb*31.);a=mix(vec3(.80,.74,.64),a,smoothstep(.42,.52,t));a=mix(a,a*.35+vec3(.02),smoothstep(.62,.66,u));a=mix(a,vec3(.55,.36,.12),smoothstep(.018,.0,abs(t-.47)));}
 if(m==5){o=vec4(mix(a,a*vec3(2.6,2.2,1.6),max(uN,uL*.75)),1.);return;}
-float lit=m==21&&vC.r>vC.b*1.3?1.:0.;if(m==21)a=vec3(.055,.07,.08);float gs=m==21?.0:m==3?.30:m==9?.55:m==18?.42:m==19?.12:m==10?.20:m==2?.10:m==11?.38:m==12?.9:m==15?.7:0.;vec3 vw=normalize(uEye-vP);if(m==12)a*=.75;float ssh=sh(uTS,vS,.0007);
+float lit=m==21&&vC.r>vC.b*1.3?1.:0.;if(m==21)a=vec3(.055,.07,.08);float gs=m==21?.0:m==24?.16:m==3?.30:m==9?.55:m==18?.42:m==19?.12:m==10?.20:m==2?.10:m==11?.38:m==12?.9:m==15?.7:0.;vec3 vw=normalize(uEye-vP);if(m==12)a*=.75;float ssh=sh(uTS,vS,.0007);
 float ns=max(dot(n,uSun),0.),nk=max(dot(n,uKd),0.);
 vec3 c=a*vec3(3.0,2.72,2.3)*ns*ssh*(1.-uN)*(1.-uRa)*uSc;
 vec3 amb=uLive>.5?sky(vec3(0,0,.55))*(.62+.38*n.z)*mix(.62,.22,uIn):sky(uKd)*2.*nk*sh(uTK,vK,${LOW?'.0019':'.0011'});
@@ -975,7 +986,7 @@ for(let e=0;e<E.length;e++){const a0=E[e],b0=e+1<E.length?E[e+1]:PTV.length,v=[]
 return L})();
 // o cua lay sang: goc, 2 canh, huong ra ngoai
 const PTO=(()=>{const f=(x0,x1,y,z0,z1)=>({o:[X(x0),Y(y),z0],u:[(x1-x0)/S,0,0],v:[0,0,z1-z0],n:[0,-1,0]}),w=(X0,a,b,z0,z1)=>({o:[X((X0(a)+X0(b))/2+5),Y(b),z0],u:[0,(b-a)/S,0],v:[0,0,z1-z0],n:[-1,0,0]}),x1=y=>441.5+(y-93)*8/379;
-return[[],[f(492,673,724,.05,3.06),w(x1,172,224,1,1.45),w(x1,412,445,1.6,2.2)],[f(541,775,799,4.4,6.46),f(430,498,725,4.5,6.3),w(Wx,214,292,4.6,5.7),w(Wx,412,445,5.2,5.8)],[f(541,763,724,6.92,9.8),f(396,780,806,6.95,9.88),w(Wx,228,300,7.9,9.2),w(Wx,412,445,8.5,9.1)],[]]})();
+return[[],[f(492,673,724,.05,2.96),w(x1,172,224,1,1.45),w(x1,412,445,1.6,2.2)],[f(541,775,799,4.4,6.46),f(430,498,725,4.5,6.3),w(Wx,214,292,4.6,5.7),w(Wx,412,445,5.2,5.8)],[f(541,763,724,6.92,9.8),f(396,780,806,6.95,9.88),w(Wx,228,300,7.9,9.2),w(Wx,412,445,8.5,9.1)],[]]})();
 
 // ============ ANH SANG THAT: do duong tia, tich luy dan khi dung yen ============
 const PTR=(()=>{
@@ -1025,6 +1036,7 @@ void mt(int m,vec3 p,inout vec3 n,inout vec3 a,out float ro,out float f0,out flo
  if(m==0){ro=.75;a*=.985+.03*no(q*1.3);}
  else if(m==2||m==10){vec2 r=fl?q.yx:q;float s=fl?.14:.18,id=floor(r.x/s);vec2 w=vec2(r.x,r.y+id*3.7);float g=fb(vec2(w.x*42.+2.5*fb(w*vec2(5.,.8)),w.y*1.7)),l=fb(vec2(w.x*13.+3.*no(w*vec2(3.,.7)),w.y*.55)),po=smoothstep(.60,.78,no(vec2(w.x*300.,w.y*9.)));a*=mix(.66,1.22,g)*mix(.86,1.14,l)*(1.-.20*po);a=mix(a,a*vec3(1.06,.99,.90),g);ro=.34+.18*g;f0=.045;}
  else if(m==3){vec2 f=fract(q/.6);a*=mix(.75,1.,step(.006,f.x)*step(.006,f.y))*(.93+.12*fb(q*5.));ro=.35;f0=.04;}
+ else if(m==24){vec2 f=abs(fract((q+vec2(.35,.55))/2.5)-.5)*2.5;a*=(.88+.16*fb(q*.9)+.09*fb(q*3.7+5.)+.04*no(q*40.))*mix(.5,1.,step(.004,1.25-f.x)*step(.004,1.25-f.y));ro=.48+.12*fb(q*2.);f0=.04;}
  else if(m==18){vec2 c=floor(q/.8),f=fract(q/.8);float g=step(.0022,f.x)*step(.0022,f.y);vec2 z=q+vec2(h2(c),h2(c+7.))*9.;float v=abs(fb(z*1.5+1.7*fb(z*2.3))-.5);a*=mix(.62,1.,g)*(1.-.055*smoothstep(.05,.0,v)-.02*fb(z*3.));ro=mix(.6,.10+.05*fb(z*4.),g);f0=.045;}
  else if(m==9){vec2 z=q*1.25+n.xy*3.;float w=fb(z*1.6),v=abs(fb(z*1.2+2.1*w)-.5),v2=abs(fb(z*3.1+4.+1.4*w)-.5);a*=1.-.42*smoothstep(.028,.0,v)*(.35+.65*w)-.16*smoothstep(.02,.0,v2)-.05*w;ro=.09;f0=.045;}
  else if(m==8){a*=.80+.34*fb(q*vec2(210.,230.))+.10*(fb(q*7.)-.5);ro=.95;f0=.02;}
@@ -1103,13 +1115,13 @@ show(){if(!pno&&(n<5||n===12||n===48||shot))this.meter();gl.disable(gl.DEPTH_TES
 const $=i=>document.getElementById(i),VEW=(k)=>({c:VIEWS[k]});
 // moi tang: cac cho dung xem. v = goc nhin trong phong, at = vi tri nhan tren ban cat tang
 const LV=[{n:'Cả nhà',cut:0,p:[{n:'Mặt tiền',v:VIEWS['Mặt tiền']},{n:'Góc phải',v:VIEWS['Góc phải']},{n:'Từ trên',v:VIEWS['Từ trên']},{n:'Phía ngõ',v:VIEWS['Phía ngõ']},{n:'Sân, cửa chính',v:VE(600,1005,1.6,583,731,1.45,58,2)},{n:'Toàn cảnh',v:VIEWS['Toàn cảnh']},{n:'Đường đê, sông',v:VIEWS['Đường đê, sông']}]},
-{n:'Tầng 1',cut:1,p:[{n:'Phòng khách',v:ROOMS[0][1],at:[560,620]},{n:'Tường TV',v:ROOMS[1][1]},{n:'Cầu thang',v:VE(556,492,1.62,690,392,1.35,66),at:[690,440]},{n:'Bếp',v:ROOMS[2][1],at:[590,170]},{n:'Tủ rượu, bàn ăn',v:VE(566,300,1.62,716,150,1.15,62)},{n:'WC 1',v:VE(528,464,1.62,462,388,1.0,78),at:[498,425]},{n:'Tủ gầm thang',v:VE(562,262,1.62,690,405,1.15,68)}]},
+{n:'Tầng 1',cut:1,p:[{n:'Phòng khách',v:ROOMS[0][1],at:[560,620]},{n:'Tường TV',v:ROOMS[1][1]},{n:'Cầu thang',v:VE(556,492,1.62,690,392,1.35,66),at:[690,440]},{n:'Bếp',v:ROOMS[2][1],at:[590,170]},{n:'Tủ rượu, bàn ăn',v:VE(566,300,1.62,716,150,1.15,62)},{n:'WC 1',v:VE(511,381,1.66,478,440,.8,96),at:[487,420]},{n:'Tủ mạng, router',v:VE(560,600,1.62,497,470,1.72,58)},{n:'Tủ gầm thang',v:VE(562,262,1.62,690,405,1.15,68)}]},
 {n:'Tầng 2',cut:2,p:[{n:'Phòng master',v:ROOMS[4][1],at:[650,650]},{n:'Tường TV master',v:ROOMS[5][1]},{n:'Phòng thay đồ',v:ROOMS[6][1],at:[478,615]},{n:'Phòng ngủ 01',v:ROOMS[7][1],at:[590,190]},{n:'WC 2',v:VE(520,468,5.22,446,340,4.5,78),at:[482,400]},{n:'Bàn PC phòng 01',v:VE(545,290,5.3,456,192,4.6,80)},{n:'TV phòng 01',v:VE(722,196,5.05,452,172,4.95,62)},{n:'Master nhìn ra sông',v:VE(640,585,5.2,664,1100,4.35,72)}]},
 {n:'Tầng 3',cut:3,p:[{n:'Phòng thờ',v:ROOMS[3][1],at:[655,620]},{n:'Hiên',v:ROOMS[9][1],at:[470,620]},{n:'Phòng ngủ 02',v:ROOMS[8][1],at:[590,200]},{n:'WC 3',v:VE(520,468,8.52,446,340,7.8,78),at:[482,400]},{n:'Tủ, bàn trang điểm 02',v:VE(618,236,8.5,468,172,7.72,84)},{n:'Hiên nhìn ra sông',v:VE(600,742,8.6,640,1300,7.0,72,2)}]},
 {n:'Tum',cut:4,p:[{n:'Sân thượng',v:ROOMS[10][1],at:[590,650]},{n:'Phòng giặt',v:VE(518,424,11.85,450,372,11.0,78),at:[485,400]},{n:'Sân phơi',v:VE(742,286,11.85,500,140,11.3,66,2),at:[600,200]},{n:'Sân thượng nhìn ra sông',v:VE(633,690,11.95,629,1300,10.1,74,2)}]}];
 // vung di lai duoc, theo mat bang [x0,y0,x1,y1]
 const WALK=[[[398,742,772,1016]],
-[[430,494,746,712],[552,310,628,500],[500,156,744,318],[528,398,556,440],[466,384,532,464]],
+[[430,494,746,712],[530,310,628,500],[500,156,744,318],[462,380,514,446]],
 [[500,114,600,300],[500,232,742,258],[560,292,610,326],[542,322,626,478],[562,474,612,502],[546,545,752,716],[546,498,610,560],[544,700,766,790],[520,500,550,544],[454,503,524,682],[522,336,546,376],[470,326,528,476]],
 [[498,156,622,300],[498,254,742,278],[549,292,600,326],[542,322,626,478],[550,474,602,502],[546,545,754,714],[546,498,602,560],[520,500,550,546],[436,500,524,790],[405,736,772,796],[522,336,546,376],[470,326,528,476]],
 [[542,320,624,480],[552,474,604,508],[412,506,762,800],[552,292,604,325],[456,114,744,296],[516,380,546,430],[478,322,522,444]]];
@@ -1148,6 +1160,7 @@ $('bm').onclick=()=>{if(NG.on&&!MU.on)$('bg').onclick();MU.bat(MU.on?0:1);PN.lai
 $('bf').onclick=()=>{const p=document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.();p?.catch?.(()=>hint('Trình duyệt này không cho mở toàn màn hình ở đây.'))};if(!document.documentElement.requestFullscreen)$('bf').hidden=true;
 function place(){for(const l of labs){const m=lastVP,w=l.w,x=m[0]*w[0]+m[4]*w[1]+m[8]*w[2]+m[12],y=m[1]*w[0]+m[5]*w[1]+m[9]*w[2]+m[13],k=m[3]*w[0]+m[7]*w[1]+m[11]*w[2]+m[15];l.b.style.transform=`translate(${((x/k+1)/2*cv.clientWidth).toFixed(1)}px,${((1-y/k)/2*cv.clientHeight).toFixed(1)}px) translate(-50%,-50%)`}}
 // ============ ANH SANG THAT CHUP SAN 360 DO: moi goc trong phong co 1 anh ngay, 1 anh toi ============
+const CHO=new Set(['0.5','1.1','1.2','1.3','1.4','1.5','1.6','1.7','4.1','4.3','4.4']);
 const PN=(()=>{const P=prog(VQ,`in vec2 u;out vec4 o;uniform sampler2D uT;uniform vec3 uR,uU,uF;uniform float uTw,uTh,uAl,uRa;void main(){vec3 d=normalize(uF+uR*u.x*uTw+uU*u.y*uTh);vec2 q=vec2(atan(d.y,d.x)/6.2831853+.5,.5-asin(clamp(d.z,-1.,1.))/3.14159265);vec3 c=textureLod(uT,q,0.).rgb;c=mix(c,mix(vec3(dot(c,vec3(.3,.59,.11))),c,.68)*vec3(.80,.835,.865),uRa);o=vec4(c,uAl);}`),
 nc=navigator.connection||{},it=nc.saveData||/2g/.test(nc.effectiveType||''),nho=LOW||it||gl.getParameter(gl.MAX_TEXTURE_SIZE)<4096,V='91611ea9',C=new Set();let T=null,co='',net=0,dang='',loi='',al=0,ve='',eye0=null;
 const key=()=>lvl+'.'+(plc+1)+(ngt?'n':MU.on?'r':''),tai=async(k,m)=>{if(location.protocol==='file:'){const u=await new Promise((r,x)=>{(window.PNJ??={})[k]=r;const s=document.createElement('script');s.src='nha_3d_anh/'+k+'.js';s.onerror=()=>{s.remove();x(Error('thieu '+k))};s.onload=()=>s.remove();document.head.append(s)}),i=new Image();i.src=u;await i.decode();return i}
@@ -1158,11 +1171,11 @@ truoc=()=>{if(it||location.protocol==='file:')return;LV[lvl].p.forEach((q,i)=>{c
 mat=()=>{const a=cam.y*Math.PI/180,e=cam.p*Math.PI/180,o=[Math.cos(e)*Math.cos(a),Math.cos(e)*Math.sin(a),Math.sin(e)];return{e:cam.t.map((v,k)=>v+o[k]*cam.d),f:o.map(v=>-v)}};
 return{truoc,lai(){ve=''},xoa(){ve='';loi=''},dat(){eye0=cam.inr?mat().e:null},
 // 0: khong dung, 1: dang cho anh, 2: ve chong mo dan, 3: chi ve anh
-tt(){if(NG.on||!PTON||!cam.inr||plc<0||!eye0)return 0;const m=mat();if(Math.hypot(...m.e.map((v,k)=>v-eye0[k]))>.03)return 0;const k=key();if(loi===k)return 0;if(co!==k||(!nho&&net<2))lay(k);if(co!==k)return 1;return al<1?2:3},
-chu(s){return NG.on?'':!PTON?'Đang tắt':loi===key()?'Chưa có ảnh góc này':s===1?'Đang tải ảnh…':s===0&&cam.inr&&eye0?'Bấm lại tên phòng để xem':''},
+tt(){if(NG.on||CHO.has(lvl+'.'+(plc+1))||!PTON||!cam.inr||plc<0||!eye0)return 0;const m=mat();if(Math.hypot(...m.e.map((v,k)=>v-eye0[k]))>.03)return 0;const k=key();if(loi===k)return 0;if(co!==k||(!nho&&net<2))lay(k);if(co!==k)return 1;return al<1?2:3},
+chu(s){return NG.on||CHO.has(lvl+'.'+(plc+1))?'':!PTON?'Đang tắt':loi===key()?'Chưa có ảnh góc này':s===1?'Đang tải ảnh…':s===0&&cam.inr&&eye0?'Bấm lại tên phòng để xem':''},
 ve(dt,mo){const m=mat(),as=RT.w/RT.h,th=Math.tan(fov*Math.PI/360)*(as<1?1/as:1);if(mo)al=Math.min(1,al+dt/.28);const k=[cam.y,cam.p,fov,RT.w,RT.h,co,net,al].join();if(!mo&&k===ve)return;ve=k;const L=look(m.e,m.f);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,RT.w,RT.h);gl.disable(gl.DEPTH_TEST);if(mo){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}else gl.disable(gl.BLEND);gl.useProgram(P.p);bindT(P,'uT',0,T);gl.uniform3fv(P.u('uR'),L.r);gl.uniform3fv(P.u('uU'),L.u);gl.uniform3fv(P.u('uF'),m.f);gl.uniform1f(P.u('uTw'),th*as);gl.uniform1f(P.u('uTh'),th);gl.uniform1f(P.u('uAl'),mo?al:1);gl.uniform1f(P.u('uRa'),MU.on&&ngt?.35:0);gl.bindVertexArray(mQ);gl.drawArrays(gl.TRIANGLES,0,3);gl.disable(gl.BLEND)}}})();
 const q=new URLSearchParams(location.hash.slice(1));
-if(q.has('n')){document.body.classList.add('shot');$('load').hidden=true;if(q.get('night'))ngt=1;if(q.get('wood'))flr=0;go(0,0,1);if(q.get('at')){const [a,b]=q.get('at').split('.').map(Number);go(a,b-1,1)}if(q.get('cut')){go(+q.get('cut'),-1,1)}if(q.get('cam')){const c=q.get('cam').split(',').map(Number);cam={t:c.slice(0,3),y:c[3],p:c[4],d:c[5]};if(c[6])fov=c[6]}shot=1;if(q.get('ng')){NG.heat(+(q.get('nong')||0));NG.gio_(+(q.get('gi')??1));NG.cua(+(q.get('mo')||0));NG.bat(1);NG.mua(+q.get('ng')-1);NG.gio(+(q.get('gio')||9));live=0}if(q.get('mua')){MU.bat(1);if(q.get('bao'))MU.bao(1);MU.muc(1);MU.huong(+q.get('mua'));MU.to_(+(q.get('to')||0));live=0}for(let i=0;i<+q.get('n');i++)frame();if(q.get('mua')){if(!q.get('pn')){nen();MU.ve(3.21,0)}}if(q.get('ng')){nen();NG.ve(.03)}if(q.get('pn')){PTR.init();const t=performance.now();PTR.bake(+q.get('pn')).then(e=>{gl.finish();window.PNOK={e,ms:Math.round(performance.now()-t)}});return}if(q.get('pt')){PTR.init();const t=performance.now();while(PTR.n<+q.get('pt')){PTR.step();if(PTR.n%8===0)gl.finish()}gl.finish();console.log('PT ms/mau',((performance.now()-t)/PTR.n).toFixed(1),'den',PTL.map(l=>l.length).join('/'),'do sang',PTR.meter().toFixed(2));PTR.show()}gl.finish()}
+if(q.has('n')){document.body.classList.add('shot');$('load').hidden=true;if(q.get('night'))ngt=1;if(q.get('wood'))flr=0;go(0,0,1);if(q.get('at')){const [a,b]=q.get('at').split('.').map(Number);go(a,b-1,1)}if(q.get('cut')){go(+q.get('cut'),-1,1)}if(q.get('cam')){const c=q.get('cam').split(',').map(Number);cam={t:c.slice(0,3),y:c[3],p:c[4],d:c[5]};if(c[6])fov=c[6];if(q.get('inr'))cam.inr=+q.get('inr')}shot=1;if(q.get('ng')){NG.heat(+(q.get('nong')||0));NG.gio_(+(q.get('gi')??1));NG.cua(+(q.get('mo')||0));NG.bat(1);NG.mua(+q.get('ng')-1);NG.gio(+(q.get('gio')||9));live=0}if(q.get('mua')){MU.bat(1);if(q.get('bao'))MU.bao(1);MU.muc(1);MU.huong(+q.get('mua'));MU.to_(+(q.get('to')||0));live=0}for(let i=0;i<+q.get('n');i++)frame();if(q.get('mua')){if(!q.get('pn')){nen();MU.ve(3.21,0)}}if(q.get('ng')){nen();NG.ve(.03)}if(q.get('pn')){PTR.init();const t=performance.now();PTR.bake(+q.get('pn')).then(e=>{gl.finish();window.PNOK={e,ms:Math.round(performance.now()-t)}});return}if(q.get('pt')){PTR.init();const t=performance.now();while(PTR.n<+q.get('pt')){PTR.step();if(PTR.n%8===0)gl.finish()}gl.finish();console.log('PT ms/mau',((performance.now()-t)/PTR.n).toFixed(1),'den',PTL.map(l=>l.length).join('/'),'do sang',PTR.meter().toFixed(2));PTR.show()}gl.finish()}
 else{go(0,0,1);frame();$('load').hidden=true;help();let pw=performance.now();const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let cs='',wl=0,pr=0,ptk='',ptw=0,pts=2,ptp=0;(function loop(t){const t0=t-pw,dt=Math.min(.06,(t-pw)/1000||.016);pw=t;const f=(keys.f?1:0)-(keys.b?1:0),s=(keys.r?1:0)-(keys.l?1:0);if(cam.inr&&(f||s))walk(f*dt*1.9,s*dt*1.5);
   if(tw){const u=reduce?1:Math.min(1,(t-tw.s)/650),e=u<.5?4*u*u*u:1-Math.pow(2-2*u,3)/2,m=(a,b)=>a+(b-a)*e,{a,b}=tw;cam={t:a.t.map((v,k)=>m(v,b.t[k])),y:m(a.y,b.y),p:m(a.p,b.p),d:m(a.d,b.d)};fov=m(a.fv,b.fv);live=1;N=0;idle=t;if(u>=1)tw=null}
